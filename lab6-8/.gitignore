@@ -1,0 +1,10 @@
+src/controller
+src/worker
+*.o
+.idea/
+cmake-build-*/
+.DS_Store
+
+/src/controller
+/src/worker
+build/
