@@ -15,7 +15,7 @@ worker: worker.o timer.o messages.o
 main.o: main.c tree.h messages.h
 tree.o: tree.c tree.h messages.h
 messages.o: messages.c messages.h
-worker.o: worker.c messages.h timer.h	§e
+worker.o: worker.c messages.h timer.h
 timer.o: timer.c timer.h
 
 clean:
