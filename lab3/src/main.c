@@ -1,6 +1,4 @@
 #include <stdio.h>
-#include <iostream>
-#include <iostream>
 #include <stdlib.h>
 #include <pthread.h>
 #include <time.h>
